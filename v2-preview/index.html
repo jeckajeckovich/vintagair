@@ -126,11 +126,19 @@ function render(){
     const next=slots.slice(1,7).map(x=>ruDate(x[0])+' · '+x[1]).join(' / ');
     const b=returnFor(r,slots[0]);
     const backLine=x=>ruDate(x[0])+' · '+x[1]+'–'+x[2];
+    const turnaround=b?.today?minutes(b.today[1])-minutes(arr):0;
+    // Editorial caution, not a published minimum connection time.
+    const shortTurn=!!b?.today&&turnaround<120;
+    const pulkovo=shortTurn&&r.flight==='ВГ 612'&&b.reverse.flight==='ВГ 613';
+    const registerUntil=pulkovo?minutes(b.today[1])-40:null;
+    const asTime=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+    const sameDay=b?.today?'<li>'+ (shortTurn?'<strong>Короткий разворот, не рекомендован:</strong> ':'В тот же день по расписанию: ')+backLine(b.today)+' <span class="muted">(между рейсами '+duration(turnaround)+')</span></li>':'';
+    const later=(b?.later||[]).map(x=>'<li>'+(shortTurn?'<strong>С запасом по времени:</strong> ':'')+backLine(x)+'</li>').join('');
     const backMarkup=b&&(b.today||b.later.length)
       ?'<div class="returnBlock"><strong>Обратно · '+b.reverse.flight+'</strong><ul>'+
-       (b.today?'<li>В тот же день: '+backLine(b.today)+' <span class="muted">(между рейсами '+duration(minutes(b.today[1])-minutes(arr))+')</span></li>':'')+
-       b.later.map(x=>'<li>'+backLine(x)+'</li>').join('')+'</ul>'+
-       '<p class="muted">Это два отдельных рейса. Перед покупкой проверь время на регистрацию и наличие мест на оба.</p>'+
+       (shortTurn?later+sameDay:sameDay+later)+'</ul>'+
+       (pulkovo?'<p><a href="https://pulkovoairport.ru/passengers/passenger_registration/">В Пулково регистрация и сдача багажа</a> заканчиваются не позднее чем за 40 минут до вылета (здесь — не позднее '+asTime(registerUntil)+'). От планового прилёта до этого времени всего '+duration(registerUntil-minutes(arr))+'. Не планируй покупку раздельных билетов, рассчитывая на этот разворот.</p>':'')+
+       '<p class="muted">Это два отдельных рейса. Время между ними не гарантирует посадку. Перед покупкой проверь правила регистрации, расписание и места на оба рейса.</p>'+
        ((r.url||s.url)===(b.reverse.url||s.url)?'':'<p><a href="'+(b.reverse.url||s.url)+'">Расписание обратного рейса</a></p>')+'</div>'
       :undatedBack[r.flight]
         ?'<p class="muted"><strong>Обратно · '+undatedBack[r.flight]+'</strong>. Перевозчик указывает номер рейса, но дату обратного вылета в подборку не внесли. <a href="https://chukotavia.ru/ru/article/view/id/511">Источник</a>.</p>'
