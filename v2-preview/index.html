@@ -10,19 +10,20 @@
 <style>
 :root{color-scheme:light;--bg:#f4f2e9;--paper:#faf8f0;--ink:#182628;--muted:#485b5a;--line:#c9ccc0;--green:#235445;--nav:#101f23;--amber:#784320}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}button,input,select{font:inherit;color:inherit}a{color:var(--green);text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid #a64a10;outline-offset:3px}
-.wrap{max-width:1032px;margin:auto;padding-inline:24px}.mast{background:var(--nav);color:#fffbeb}.mast .wrap{display:flex;gap:16px;justify-content:space-between;align-items:center;min-height:60px}.mark{display:flex;gap:10px;align-items:center}.mark svg{color:#ffd287;flex:none}.mark strong{font-size:1.12rem;letter-spacing:.035em}.tag,.mono{font:600 .78rem/1.4 ui-monospace,Consolas,monospace}.tag{color:#e8d8ad}.intro{padding-block:29px 22px;border-bottom:1px solid var(--line)}h1{font-size:clamp(1.8rem,4.4vw,3rem);letter-spacing:-.043em;line-height:1.07;margin:0 0 9px}p{margin:0}.muted{color:var(--muted)}.intro p{max-width:680px}.controls{padding-block:18px;display:grid;grid-template-columns:1.12fr 1.2fr 1.3fr auto;gap:12px;align-items:end}label{display:grid;gap:4px;font-weight:650;font-size:.84rem;min-width:0}select,input,button{min-width:0;min-height:44px;border:1px solid #9aa79d;border-radius:4px;background:var(--paper);padding:8px 10px;width:100%}select,input{font-size:1rem}button{cursor:pointer;font-size:.9rem}button:hover{background:#e5eadd}.resultsHead{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding:0 0 9px}h2{margin:0;font-size:1.07rem}.row{border-bottom:1px solid var(--line)}summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:1fr 10rem 10rem;gap:14px;align-items:center;min-height:78px;padding:12px 4px}summary::-webkit-details-marker{display:none}summary:hover,.row[open] summary{background:#ebece0}summary .title{font-weight:720;font-size:1.04rem;display:block}small{font-size:.82rem}.type{font-weight:720;color:var(--green);display:block}.multiple{color:var(--amber)}.date{font-weight:650;display:block}.end{display:flex;gap:7px;justify-content:space-between;align-items:center}.arrow{color:var(--green);font-size:1rem;transition:transform .15s}.row[open] .arrow{transform:rotate(180deg)}.detail{padding:11px 12px 16px;background:var(--paper);font-size:.89rem}.detail p+p{margin-top:8px}.dates{font-variant-numeric:tabular-nums}.empty{padding:24px 4px;border-bottom:1px solid var(--line)}.empty strong{display:block}.flags{display:flex;align-items:flex-start;gap:8px;padding-block:18px 24px;max-width:850px;font-size:.85rem}.flags svg{flex:none;margin-top:2px}.foot{border-top:1px solid var(--line);padding-block:15px 20px;font-size:.83rem}.foot a{display:inline-block;margin-block:6px}
+.wrap{max-width:1032px;margin:auto;padding-inline:24px}.mast{background:var(--nav);color:#fffbeb}.mast .wrap{display:flex;gap:16px;justify-content:space-between;align-items:center;min-height:60px}.mark{display:flex;gap:10px;align-items:center}.mark svg{color:#ffd287;flex:none}.mark strong{font-size:1.12rem;letter-spacing:.035em}.tag,.mono{font:600 .78rem/1.4 ui-monospace,Consolas,monospace}.tag{color:#e8d8ad}.intro{padding-block:29px 22px;border-bottom:1px solid var(--line)}h1{font-size:clamp(1.8rem,4.4vw,3rem);letter-spacing:-.043em;line-height:1.07;margin:0 0 9px}p{margin:0}.muted{color:var(--muted)}.intro p{max-width:680px}.controls{padding-block:18px;display:grid;grid-template-columns:1.12fr 1.2fr 1.3fr auto;gap:12px;align-items:end}label{display:grid;gap:4px;font-weight:650;font-size:.84rem;min-width:0}select,input,button{min-width:0;min-height:44px;border:1px solid #9aa79d;border-radius:4px;background:var(--paper);padding:8px 10px;width:100%}select,input{font-size:1rem}button{cursor:pointer;font-size:.9rem}button:hover{background:#e5eadd}.routeTools{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:12px;align-items:end;padding-bottom:16px}.switch{display:flex;align-items:center;gap:8px;min-height:44px}.switch input{width:19px;height:19px;min-height:0;flex:none;accent-color:var(--green)}.returnBlock{border-left:2px solid #859b89;padding-left:10px;margin-block:11px}.returnBlock ul{padding-left:18px;margin:5px 0}.returnBlock li+li{margin-top:5px}@media(max-width:515px){.routeTools{grid-template-columns:1fr;gap:4px}.controls{padding-bottom:10px}}.resultsHead{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding:0 0 9px}h2{margin:0;font-size:1.07rem}.row{border-bottom:1px solid var(--line)}summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:1fr 10rem 10rem;gap:14px;align-items:center;min-height:78px;padding:12px 4px}summary::-webkit-details-marker{display:none}summary:hover,.row[open] summary{background:#ebece0}summary .title{font-weight:720;font-size:1.04rem;display:block}small{font-size:.82rem}.type{font-weight:720;color:var(--green);display:block}.multiple{color:var(--amber)}.date{font-weight:650;display:block}.end{display:flex;gap:7px;justify-content:space-between;align-items:center}.arrow{color:var(--green);font-size:1rem;transition:transform .15s}.row[open] .arrow{transform:rotate(180deg)}.detail{padding:11px 12px 16px;background:var(--paper);font-size:.89rem}.detail p+p{margin-top:8px}.dates{font-variant-numeric:tabular-nums}.empty{padding:24px 4px;border-bottom:1px solid var(--line)}.empty strong{display:block}.flags{display:flex;align-items:flex-start;gap:8px;padding-block:18px 24px;max-width:850px;font-size:.85rem}.flags svg{flex:none;margin-top:2px}.foot{border-top:1px solid var(--line);padding-block:15px 20px;font-size:.83rem}.foot a{display:inline-block;margin-block:6px}
 @media(max-width:690px){.controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.wrap{padding-inline:15px}.intro{padding-top:23px}summary{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:7px 14px;padding:10px 2px}summary>span:first-child{grid-column:1/-1}.mast .wrap{min-height:54px}.resultsHead{gap:4px}.end{justify-content:space-between}}[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <header class="mast"><div class="wrap"><div class="mark"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m2 13 8-2 4-8h2l-1 8 6 1v2l-6 1-2 6h-2l1-6-6 1-2 3H2l1-5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg><strong>VintageAir</strong></div><span class="tag">ПРЕВЬЮ</span></div></header>
 <main class="wrap">
-<div class="intro"><h1>Рейсы по типу самолёта</h1><p class="muted">Як-40, Ан-24 и Ан-26 в региональных расписаниях. Выбери самолёт или маршрут и посмотри ближайшие даты.</p></div>
+<div class="intro"><h1>Рейсы по типу самолёта</h1><p class="muted">Як-40, Ан-24 и Ан-26 в региональных расписаниях. Найди маршрут по типу самолёта и посмотри, когда есть рейс обратно.</p></div>
 <form class="controls" id="filters" aria-label="Фильтры рейсов">
 <label>Самолёт<select id="type"><option value="">Все типы</option><option>Як-40</option><option>Ан-24</option><option>Ан-26</option><option>DHC-6</option></select></label>
 <label>Регион<select id="region"><option value="">Все регионы</option><option>Вологодская область</option><option>Камчатка</option><option>Чукотка</option></select></label>
 <label>Дата вылета<input type="date" id="day"></label>
 <button type="reset">Сбросить</button>
+<div class="routeTools"><label>Город или номер рейса<input type="search" id="query" placeholder="Например, Вологда или ДЕ 123"></label><label class="switch"><input type="checkbox" id="round">Только с обратным рейсом</label></div>
 </form>
 <section aria-labelledby="routeTitle"><header class="resultsHead"><h2 id="routeTitle">Ближайшие рейсы</h2><span class="mono muted" id="count" role="status"></span></header><div id="rows"></div><noscript><p class="empty">Для фильтрации нужен JavaScript. Оригинальные расписания доступны по ссылкам ниже.</p></noscript></section>
 <div class="flags muted"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8.5" stroke="currentColor"/><path d="M10 9v5m0-8v1" stroke="currentColor" stroke-width="1.6"/></svg><p>Тип указан в расписании, но авиакомпания может заменить борт. Это не подтверждение фактического вылета или наличия мест. Данные проверены 6 декабря 2026 года; автообновления пока нет.</p></div>
@@ -47,6 +48,36 @@ const routes=[
   chu('Лаврентия','АД 117',['09','23'],'12:10'),
   chu('Певек','АД 21',['10','24'],'12:20')
 ];
+// The four KAP reverse flights share their published dates with the corresponding outbound.
+const back={
+ 'ДЕ 123':{flight:'ДЕ 124',times:{'10:30':['13:50','15:50'],'11:00':['14:20','16:20']}},
+ 'ДЕ 251':{flight:'ДЕ 252',times:{'11:15':['14:20','16:20']}},
+ 'ДЕ 107':{flight:'ДЕ 108',times:{'11:30':['15:40','18:20'],'10:00':['14:10','17:00']}},
+ 'ДЕ 173':{flight:'ДЕ 174',times:{'10:00':['11:45','12:30']}},
+ 'ВГ 612':{flight:'ВГ 613',times:{'09:00':['11:10','12:45']},url:'https://rasp.yandex.ru/all-transport/saint-petersburg--vologda'}
+};
+const undatedBack={'АД 113':'АД 114','АД 117':'АД 118','АД 21':'АД 22'};
+const forward=[...routes];
+for(const r of forward){
+ const b=back[r.flight];
+ if(!b)continue;
+ const times=(dep)=>{if(!b.times[dep])throw Error('Missing reverse time for '+b.flight);return b.times[dep]};
+ routes.push({...r,from:r.to,to:r.from,flight:b.flight,returnFlight:r.flight,url:b.url,
+    rules:(r.rules||[]).map(([from,to,days,dep])=>[from,to,days,...times(dep)]),
+    extra:r.extra.map(([day,dep])=>[day,...times(dep)])});
+ r.returnFlight=b.flight;
+}
+const byFlight=new Map(routes.map(r=>[r.flight,r]));
+const returnFor=(r,[day,dep,arr])=>{
+ const reverse=byFlight.get(r.returnFlight);
+ if(!reverse)return null;
+ const today=reverse.slots.find(([d,t])=>d===day&&t>arr);
+ const later=reverse.slots.filter(([d])=>d>day).slice(0,2);
+ return {reverse,today,later};
+};
+const minutes=t=>Number(t.slice(0,2))*60+Number(t.slice(3));
+const duration=n=>[n>=60?Math.floor(n/60)+' ч':'',n%60?(n%60)+' мин':''].filter(Boolean).join(' ');
+const norm=s=>s.toLocaleLowerCase('ru').replace(/ё/g,'е').replace(/[^a-zа-я0-9]/g,'');
 const utc=d=>new Date(d+'T12:00:00Z');
 const iso=d=>d.toISOString().slice(0,10);
 for(const r of routes){
@@ -66,17 +97,23 @@ function today(region){
   const parts=Object.fromEntries(new Intl.DateTimeFormat('en',{year:'numeric',month:'2-digit',day:'2-digit',timeZone:tz}).formatToParts(new Date()).map(x=>[x.type,x.value]));
   return parts.year+'-'+parts.month+'-'+parts.day;
 }
-const type=document.querySelector('#type'),region=document.querySelector('#region'),day=document.querySelector('#day'), rows=document.querySelector('#rows'),count=document.querySelector('#count'),heading=document.querySelector('#routeTitle');
+const query=document.querySelector('#query'),round=document.querySelector('#round'),type=document.querySelector('#type'),region=document.querySelector('#region'),day=document.querySelector('#day'), rows=document.querySelector('#rows'),count=document.querySelector('#count'),heading=document.querySelector('#routeTitle');
 function render(){
   const matching=routes.flatMap(r=>{
     const s=sources[r.src];
     if((type.value&&!r.types.includes(type.value))||(region.value&&s.region!==region.value))return [];
     const threshold=today(s.region);
-    const slots=r.slots.filter(x=>day.value?x[0]===day.value:x[0]>=threshold);
+    if(query.value.trim()&&!norm(r.from+r.to+r.flight).includes(norm(query.value)))return [];
+    const slots=r.slots.filter(x=>{
+      if(day.value?x[0]!==day.value:x[0]<threshold)return false;
+      if(!round.checked)return true;
+      const b=returnFor(r,x);
+      return b&&(b.today||b.later.length);
+    });
     return slots.length?[{r,s,slots,archived:slots[0][0]<threshold}]:[];
   }).sort((a,b)=>a.slots[0][0].localeCompare(b.slots[0][0])||a.slots[0][1].localeCompare(b.slots[0][1]));
   heading.textContent=day.value?'Вылеты на '+ruDate(day.value):'Ближайшие рейсы';
-  count.textContent=matching.length?'Маршрутов: '+matching.length:'';
+  count.textContent=matching.length?'Направлений: '+matching.length:'';
   if(!matching.length){
     rows.innerHTML='<div class="empty"><strong>Нет рейсов в подборке</strong><p class="muted">'+(day.value?'Попробуй другую дату или сбрось фильтры.':'Измени фильтры. Чтобы увидеть уже прошедшие даты из подборки, выбери дату вручную.')+' Подборка не охватывает всё расписание перевозчиков.</p></div>';
     return;
@@ -87,11 +124,23 @@ function render(){
     const air=variable?'Ан-24 / Ан-26':r.types[0];
     const status=variable?'Также возможен DHC-6':'Тип по расписанию';
     const next=slots.slice(1,7).map(x=>ruDate(x[0])+' · '+x[1]).join(' / ');
-    return '<details class="row"><summary><span><span class="title">'+r.from+' → '+r.to+'</span><small class="muted">'+r.flight+' · '+s.name+'</small></span><span><span class="type'+(variable?' multiple':'')+'">'+air+'</span><small class="muted">'+status+'</small></span><span class="end"><span><span class="date">'+ruDate(d)+'</span><small class="muted">'+dep+'–'+arr+(archived?' · архив':'')+'</small></span><span class="arrow" aria-hidden="true">⌄</span></span></summary><div class="detail"><p><strong>Местное время:</strong> '+dep+' вылет, '+arr+' прилёт. '+(variable?'В расписании указано несколько типов: Ан-24, Ан-26Б-100 или DHC-6.':'Указанный в расписании тип может измениться.')+'</p>'+(next?'<p class="dates"><strong>Следующие даты:</strong> '+next+'</p>':'')+'<p><a href="'+s.url+'">Открыть источник: '+(s.label||s.name)+'</a></p></div></details>';
+    const b=returnFor(r,slots[0]);
+    const backLine=x=>ruDate(x[0])+' · '+x[1]+'–'+x[2];
+    const backMarkup=b&&(b.today||b.later.length)
+      ?'<div class="returnBlock"><strong>Обратно · '+b.reverse.flight+'</strong><ul>'+
+       (b.today?'<li>В тот же день: '+backLine(b.today)+' <span class="muted">(между рейсами '+duration(minutes(b.today[1])-minutes(arr))+')</span></li>':'')+
+       b.later.map(x=>'<li>'+backLine(x)+'</li>').join('')+'</ul>'+
+       '<p class="muted">Это два отдельных рейса. Перед покупкой проверь время на регистрацию и наличие мест на оба.</p>'+
+       ((r.url||s.url)===(b.reverse.url||s.url)?'':'<p><a href="'+(b.reverse.url||s.url)+'">Расписание обратного рейса</a></p>')+'</div>'
+      :undatedBack[r.flight]
+        ?'<p class="muted"><strong>Обратно · '+undatedBack[r.flight]+'</strong>. Перевозчик указывает номер рейса, но дату обратного вылета в подборку не внесли. <a href="https://chukotavia.ru/ru/article/view/id/511">Источник</a>.</p>'
+        :'<p class="muted">Обратных рейсов на эту дату или позже пока нет в подборке.</p>';
+    return '<details class="row"><summary><span><span class="title">'+r.from+' → '+r.to+'</span><small class="muted">'+r.flight+' · '+s.name+'</small></span><span><span class="type'+(variable?' multiple':'')+'">'+air+'</span><small class="muted">'+status+'</small></span><span class="end"><span><span class="date">'+ruDate(d)+'</span><small class="muted">'+dep+'–'+arr+(archived?' · архив':'')+'</small></span><span class="arrow" aria-hidden="true">⌄</span></span></summary><div class="detail"><p><strong>Местное время:</strong> '+dep+' вылет, '+arr+' прилёт. '+(variable?'В расписании указано несколько типов: Ан-24, Ан-26Б-100 или DHC-6.':'Указанный в расписании тип может измениться.')+'</p>'+backMarkup+(next?'<p class="dates"><strong>Следующие даты:</strong> '+next+'</p>':'')+'<p><a href="'+(r.url||s.url)+'">Открыть источник: '+(s.label||s.name)+'</a></p></div></details>';
   }).join('');
 }
 const form=document.querySelector('#filters');
 form.addEventListener('change',render);
+query.addEventListener('input',render);
 form.addEventListener('reset',()=>setTimeout(render,0));
 form.addEventListener('submit',e=>e.preventDefault());
 render();
